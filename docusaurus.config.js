@@ -19,9 +19,6 @@ const config = {
   // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl: '/',
 
-  //Local Plausible Analytics
-  scripts: [{src: process.env.TRACKER, defer: true, 'data-domain': 'alexfornuto.com'}],
-
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
   //organizationName: 'facebook', // Usually your GitHub org/user name.
